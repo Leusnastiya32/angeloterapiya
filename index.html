@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ангелотерапия по-славянски</title>
-<meta name="claude:search" content="Черновик лендинга онлайн-курса «Ангелотерапия по-славянски»: славянский мистический стиль, картины Велеса, Макоши и берегинь, программа из 12 уроков на красной нити, три пакета участия.">
+<meta name="claude:search" content="Черновик лендинга онлайн-курса «Ангелотерапия по-славянски»: славянский мистический стиль, картины Велеса, Макоши и берегинь, программа из 18 уроков на красной нити, три пакета участия.">
 <style>
   body { margin: 0; background: #0C1814; overflow-x: hidden; }
   .draft-note { font: 14px/1.5 system-ui, sans-serif; background: #FFF4CC; color: #4A3B00; padding: 10px 16px; text-align: center; }
@@ -83,13 +83,25 @@
 #jla .dom .txt { padding: 40px 0 72px; }
 #jla .dom .marks { margin: 0 0 1.4em; }
 
+/* пять шагов на красной нити */
+#jla .cep { position: relative; display: grid; gap: 10px; margin: 6px 0 26px; padding-left: 26px; }
+#jla .cep li { position: relative; font: 400 21px/1.3 'Monomakh', Georgia, serif; color: var(--lgold); }
+#jla .cep li::before { content: ""; position: absolute; left: -26px; top: .34em; width: 13px; height: 13px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #D25B57, #A32A2C 55%, #7E1C20); }
+#jla .cep::before { content: ""; position: absolute; left: 5px; top: 14px; bottom: 14px; width: 3px; border-radius: 3px; background: #A32A2C; transform-origin: 0 0; }
+#jla.js .cep::before { transform: scale(var(--nx, 1), var(--ny, 0)); }
+#jla.js .cep.on::before { transform: none; transition: transform 1.3s cubic-bezier(.3,.7,.2,1); }
+#jla .dom b, #jla .levo .txt p b, #jla .levo .marks b { font-weight: 600; color: var(--lgold); }
+#jla .levo .marks { margin: 0 0 1.5em; }
+#jla .levo .marks li + li { margin-top: 10px; }
+#jla .skazat { display: flex; flex-wrap: wrap; gap: 8px 26px; font-size: clamp(25px, 2.5vw, 32px); line-height: 1.25; color: var(--gold); }
+
 /* хранители */
 #jla .tri { display: grid; gap: 44px; }
 #jla .tri .pic { border-radius: 200px 200px 16px 16px; overflow: hidden; border: 1px solid rgba(212,178,106,.55); aspect-ratio: 4/5; }
 #jla .tri .pic img { height: 100%; object-fit: cover; object-position: 50% 20%; transition: transform 1.2s cubic-bezier(.2,.7,.2,1); }
 #jla .tri article:hover .pic img { transform: scale(1.04); }
-#jla .tri h3 { font-size: 36px; color: var(--gold); margin: 22px 0 10px; }
-#jla .domovoy { margin-top: 48px; padding-top: 26px; border-top: 1px solid rgba(212,178,106,.35); max-width: 46em; }
+#jla .tri h3 { font-size: 36px; color: var(--gold); margin: 22px 0 6px; }
+#jla .tri .kto { color: var(--lgold); font-weight: 500; line-height: 1.45; margin-bottom: .7em; }
 
 /* картина на весь блок */
 #jla .fon { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; max-width: none; object-fit: cover; }
@@ -119,9 +131,12 @@
 #jla .modul + .modul { margin-top: 54px; }
 #jla .modul h3 { font-size: clamp(27px, 3.3vw, 38px); position: relative; margin-bottom: 14px; }
 #jla .modul h3::before { content: ""; position: absolute; left: -40px; top: .18em; width: 22px; height: 22px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #D25B57, #A32A2C 55%, #7E1C20); box-shadow: 0 0 0 5px #F8F5EE; }
+#jla .nomer { display: block; font-size: 15px; color: var(--sage); margin-bottom: 4px; }
+#jla .uroki li { position: relative; padding: 15px 0; border-bottom: 1px solid rgba(30,70,54,.18); font-size: clamp(17px, 1.7vw, 20px); font-weight: 500; line-height: 1.4; }
+#jla .uroki small { display: block; font-size: 14px; font-weight: 400; color: var(--sage); }
+#jla .uroki li::before { content: ""; position: absolute; left: -34px; top: 24px; width: 10px; height: 10px; border-radius: 50%; background: var(--nit); box-shadow: 0 0 0 3px #F8F5EE; }
 #jla details { border-bottom: 1px solid rgba(30,70,54,.18); position: relative; }
-#jla details::before { content: ""; position: absolute; left: -34px; top: 27px; width: 10px; height: 10px; border-radius: 50%; background: var(--nit); box-shadow: 0 0 0 3px #F8F5EE; }
-#jla summary { cursor: pointer; list-style: none; padding: 18px 44px 18px 0; font-size: clamp(17px, 1.7vw, 20px); font-weight: 500; line-height: 1.4; position: relative; }
+#jla summary { color: var(--nit); cursor: pointer; list-style: none; padding: 18px 44px 18px 0; font-size: clamp(17px, 1.7vw, 20px); font-weight: 500; line-height: 1.4; position: relative; }
 #jla summary::-webkit-details-marker { display: none; }
 #jla summary small { display: block; font-size: 14px; font-weight: 400; color: var(--sage); }
 #jla summary::after { content: "+"; position: absolute; right: 8px; top: 50%; transform: translateY(-50%); font: 400 28px/1 'Onest', sans-serif; color: var(--nit); }
@@ -138,8 +153,8 @@
 #jla .efiry b { display: block; font-weight: 500; font-size: 15px; color: var(--nit); margin-bottom: 6px; }
 
 /* что получите: световая сеть рода */
-#jla .itog { background: var(--noch); }
-#jla .itog .fon { object-position: 100% 50%; }
+#jla .levo { background: var(--noch); }
+#jla .levo .fon { object-position: 100% 50%; }
 #jla .itog ul { display: grid; gap: 24px 44px; }
 #jla .itog li { padding-top: 18px; border-top: 1px solid rgba(212,178,106,.45); font-size: 17px; line-height: 1.5; }
 #jla .itog li b { font: 400 25px/1.25 'Monomakh', Georgia, serif; color: var(--lgold); }
@@ -228,26 +243,39 @@
   #jla .pismo .wrap, #jla .vremya .wrap, #jla .komu .wrap { grid-template-columns: 5fr 6fr; gap: 72px; }
   #jla .format { grid-template-columns: 1fr 1fr 1.5fr; gap: 40px; }
   #jla .att { grid-template-columns: 1fr 1fr; }
-  #jla .efiry ol, #jla .pakety, #jla .tri { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  #jla .tri { gap: 32px; align-items: start; }
-  #jla .tri article:nth-child(2) { margin-top: 56px; }
+  #jla .efiry ol, #jla .pakety { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #jla .tri { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 56px 32px; align-items: start; }
+  #jla .tri article { grid-column: span 2; }
+  #jla .tri article:nth-child(4) { grid-column: 2 / span 2; }
+  #jla .cep { grid-template-columns: repeat(5, auto); justify-content: space-between; gap: 0; padding: 24px 0 0; --nx: 0; --ny: 1; }
+  #jla .cep li::before { left: 0; top: -21px; }
+  #jla .cep::before { left: 4px; right: 102px; top: 8px; bottom: auto; width: auto; height: 3px; }
   #jla .nitka { padding-left: 64px; }
   #jla .nitka::before, #jla .nitka .hod { left: 13px; }
   #jla .modul h3::before { left: -60px; }
-  #jla details::before { left: -54px; }
+  #jla .uroki li::before { left: -54px; }
   #jla .dom { min-height: 760px; display: flex; align-items: center; }
   #jla .dom > img { position: absolute; inset: 0; z-index: -2; height: 100%; object-fit: cover; object-position: 100% 50%; }
   #jla .dom::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(12,24,20,.9) 0, rgba(12,24,20,.72) 44%, rgba(12,24,20,0) 70%), linear-gradient(180deg, var(--noch) 0, transparent 16%, transparent 84%, var(--noch) 100%); }
   #jla .dom .txt { max-width: 540px; padding: 90px 0; }
-  #jla .itog { min-height: 860px; display: flex; align-items: center; }
-  #jla .itog .txt { max-width: 560px; }
-  #jla .itog::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, var(--noch) 0, rgba(12,24,20,0) 16%, rgba(12,24,20,0) 82%, var(--noch) 100%), linear-gradient(90deg, rgba(12,24,20,.72) 0, rgba(12,24,20,.45) 40%, rgba(12,24,20,0) 58%); }
+  #jla .levo { min-height: 860px; display: flex; align-items: center; }
+  #jla .levo .txt { max-width: 560px; }
+  #jla .levo::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, var(--noch) 0, rgba(12,24,20,0) 16%, rgba(12,24,20,0) 82%, var(--noch) 100%), linear-gradient(90deg, rgba(12,24,20,.72) 0, rgba(12,24,20,.45) 40%, rgba(12,24,20,0) 58%); }
   #jla .yulia .wrap { grid-template-columns: minmax(0, 520px) 1fr; gap: 48px; min-height: 760px; }
 }
 @media (min-width: 860px) and (max-width: 1180px) {
-  #jla .itog .fon { left: auto; right: -14%; width: 100%; }
-  #jla .itog .txt { max-width: 470px; }
-  #jla .itog::before { background: linear-gradient(180deg, var(--noch) 0, rgba(12,24,20,0) 16%, rgba(12,24,20,0) 82%, var(--noch) 100%), linear-gradient(90deg, rgba(12,24,20,.94) 0, rgba(12,24,20,.82) 48%, rgba(12,24,20,0) 76%); }
+  #jla .levo .fon { left: auto; right: -14%; width: 100%; }
+  #jla .levo .txt { max-width: 470px; }
+  #jla .levo::before { background: linear-gradient(180deg, var(--noch) 0, rgba(12,24,20,0) 16%, rgba(12,24,20,0) 82%, var(--noch) 100%), linear-gradient(90deg, rgba(12,24,20,.94) 0, rgba(12,24,20,.82) 48%, rgba(12,24,20,0) 76%); }
+}
+@media (min-width: 860px) {
+  #jla .rod .fon { left: auto; right: -15%; width: 100%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 22%); mask-image: linear-gradient(90deg, transparent, #000 22%); }
+  #jla .rod .txt { max-width: 500px; }
+  #jla .seychas .fon { object-position: 100% 10%; }
+}
+@media (min-width: 860px) and (max-width: 1180px) {
+  #jla .rod .fon { right: -44%; }
+  #jla .rod .txt { max-width: 440px; }
 }
 /* рядом с уроками стоит окно, картина в нём меняется вместе с модулем */
 @media (min-width: 1000px) {
@@ -264,11 +292,12 @@
   #jla .hero-in { align-items: flex-end; padding: 300px 0 44px; }
   #jla .dom > img { aspect-ratio: 4/3; object-fit: cover; object-position: 85% 50%; -webkit-mask-image: linear-gradient(transparent, #000 14%, #000 80%, transparent); mask-image: linear-gradient(transparent, #000 14%, #000 80%, transparent); }
   #jla .btns .btn { flex: 1 1 100%; }
+  #jla .tri .pic { aspect-ratio: 1/1.08; }
   #jla .komu .fon { object-position: 50% 0; height: 620px; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
   #jla .komu::before { background: linear-gradient(180deg, var(--noch) 0, rgba(12,24,20,0) 90px); }
-  #jla .itog { padding-top: 0; }
-  #jla .itog .fon { position: relative; inset: auto; height: auto; aspect-ratio: 4/3; object-position: 100% 50%; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); margin-bottom: -30px; }
-  #jla .itog::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 90px; z-index: -1; background: linear-gradient(#0C1814, rgba(12,24,20,0)); }
+  #jla .levo { padding-top: 0; }
+  #jla .levo .fon { position: relative; inset: auto; height: auto; aspect-ratio: 4/3; object-position: 100% 50%; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); margin-bottom: -30px; }
+  #jla .levo::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 90px; z-index: -1; background: linear-gradient(#0C1814, rgba(12,24,20,0)); }
   #jla .paket-sec .fon { height: 620px; }
   #jla .cena .izh { font-size: 37px; }
   #jla .cena s { font-size: 21px; }
@@ -361,40 +390,87 @@
     </div>
   </div></section>
 
+  <section class="kart levo seychas">
+    <img class="fon" data-ogni=".937 .352 .09" src="img/seychas.jpg" alt="Женщина идёт сквозь метель к далёкому тёплому окну" loading="lazy">
+    <canvas data-vid="sneg" aria-hidden="true"></canvas>
+    <div class="wrap"><div class="txt">
+      <h2 class="slova rv">Почему это нужно сейчас</h2>
+      <p class="lead rv">Современная реальность бьёт по базовым опорам:</p>
+      <ul class="marks casc rv">
+        <li><b>неверие в себя</b>, ощущение «мне не дано», «всё бессмысленно»</li>
+        <li><b>потеря интереса к жизни</b>, пустота, хроническая усталость</li>
+        <li><b>трудности выбора</b>: страх ошибки, вина, зависание</li>
+        <li><b>нет достатка</b>: экономическое давление, долги, нестабильность</li>
+        <li><b>здоровье</b>: напряжение, психосоматика</li>
+        <li><b>конфликты</b>: агрессия, раздражение, непонимание, разрыв близости</li>
+        <li><b>«жизнь происходит сама»</b>: утрата субъектности</li>
+      </ul>
+      <p class="rv vyvod">С точки зрения нейрофизиологии это часто одно и то же: <b>нервная система перегружена</b>, человек живёт в режиме «бей, беги, замри», и тогда падают деньги, здоровье, отношения, способность хотеть и выбирать.</p>
+    </div></div>
+  </section>
+
   <section class="dom">
     <img data-ogni=".816 .375 .15; .6 .43 .16" src="img/dom.jpg" alt="Свеча, чаша воды и красная нить у замёрзшего окна, в глубине избы сидит домовой" loading="lazy">
     <div class="wrap"><div class="txt">
       <h2 class="slova rv">Что такое «ангелотерапия по‑славянски»</h2>
-      <p>Это не про «улететь в эзотерику». Это про то, чтобы создать внутри устойчивую систему поддержки:</p>
-      <ul class="marks">
-        <li>через символы (нить, вода, свеча, дом, полотно жизни)</li>
-        <li>через архетипы славянской традиции (Велес, Макошь, Домовой, Зори, Берегини)</li>
-        <li>через психологические практики саморефлексии (контейнер безопасности, работа с внутренним критиком, границы, завершение незавершённого)</li>
+      <p class="rv">Это система поддерживающей терапии и саморефлексии через славянских Хранителей (Богов, Берегинь, духов‑покровителей) как через <b>архетипы</b>. Они запускают в психике конкретные функции: опору, выбор, защиту, достаток, смысл.</p>
+      <p class="rv">Курс даёт не «мистику ради мистики», а структуру восстановления:</p>
+      <ol class="cep casc rv"><li>символ</li><li>тело</li><li>решение</li><li>действие</li><li>закрепление</li></ol>
+      <p class="lead rv">Вы не «становитесь другой». Вы возвращаете себе то, что уже есть: способность держать свет.</p>
+    </div></div>
+  </section>
+
+  <section class="kart levo rod">
+    <img class="fon" data-ogni=".533 .79 .2" src="img/rod.jpg" alt="За женщиной стоят её предки, золотая нить идёт из рук в руки" loading="lazy">
+    <canvas data-vid="iskry" aria-hidden="true"></canvas>
+    <div class="wrap"><div class="txt">
+      <h2 class="slova rv">Родовая световая сеть</h2>
+      <p class="lead rv">Она есть у каждого человека: невидимая система поддержки, которая передаётся как память рода и как «световой генетический код». Так об этом говорит язык традиции.</p>
+      <p class="rv">В современном языке это можно объяснить так:</p>
+      <ul class="marks casc rv">
+        <li><b>наследуемые стратегии выживания</b>: эпигенетика стресса, родовые сценарии</li>
+        <li><b>внутренние ресурсные фигуры</b>: хранитель, взрослый, защитник, наставник</li>
+        <li><b>нервная система</b>, которая либо в хроническом стрессе, либо в восстановлении</li>
       </ul>
-      <p class="lead">Вы не «становитесь другой». Вы возвращаете себе то, что уже есть: способность держать свет.</p>
+      <p class="rv vyvod">Курс включает эту сеть и переводит её в реальность:</p>
+      <p class="skazat izh casc rv"><span>«я не одна»</span><span>«я могу»</span><span>«у меня есть выбор»</span><span>«я держу свою жизнь»</span></p>
     </div></div>
   </section>
 
   <section class="hran"><div class="wrap">
-    <h2 class="slova rv">Святки — это ворота</h2>
+    <h2 class="slova rv">Главные Хранители курса</h2>
     <div class="tri">
-      <article class="rv">
-        <div class="pic"><img data-ogni=".045 .45 .3" src="img/makosh.jpg" alt="Макошь прядёт красную нить у окна" loading="lazy"></div>
-        <h3>Макошь</h3>
-        <p>Нить судьбы и возвращение субъектности. С ней вы переплетаете полотно жизни: деньги, отношения, здоровье.</p>
-      </article>
       <article class="rv">
         <div class="pic"><img src="img/veles.jpg" alt="Велес с посохом, за его плечом медведь" loading="lazy"></div>
         <h3>Велес</h3>
-        <p>Архетип мудрости, достатка и проводника: он учит видеть путь без паники и держать свою нить.</p>
+        <p class="kto">бог денег и предназначения</p>
+        <p>Достаток, обмен, чувство «я могу зарабатывать», ценность труда, путь и призвание.</p>
+      </article>
+      <article class="rv">
+        <div class="pic"><img data-ogni=".045 .45 .3" src="img/makosh.jpg" alt="Макошь прядёт красную нить у окна" loading="lazy"></div>
+        <h3>Макошь</h3>
+        <p class="kto">богиня судьбы и внешних событий, вожжи судьбы</p>
+        <p>Субъектность, выбор, выход из «обстоятельства рулят», умение притягивать нужных людей и события через ясные решения и границы.</p>
       </article>
       <article class="rv">
         <div class="pic"><img src="img/bereginya.jpg" alt="Три берегини на берегу лесной реки" loading="lazy"></div>
         <h3>Берегини</h3>
-        <p>Ваши внутренние стражи. Архетип «заботы и границы», а не «жертвы».</p>
+        <p class="kto">хранители жизни: купол, благословение, защита</p>
+        <p>Ощущение безопасности, защита от разрушения, в том числе психологического, восстановление границ.</p>
+      </article>
+      <article class="rv">
+        <div class="pic"><img data-ogni=".89 .36 .5" src="img/domovoy.jpg" alt="Домовой с ключом и хлебом у тёплой печи" loading="lazy"></div>
+        <h3>Домовой</h3>
+        <p class="kto">хранитель семьи и жилья</p>
+        <p>Семейный мир, ощущение «у меня есть тыл», порядок как каркас психики.</p>
+      </article>
+      <article class="rv">
+        <div class="pic"><img src="img/zorya.jpg" alt="Зоря на краю заснеженного поля на рассвете" loading="lazy"></div>
+        <h3>Зоря</h3>
+        <p class="kto">кокон света и опора внутреннего света</p>
+        <p>Надежда, интерес к жизни, способность радоваться, мягкая устойчивость, восстановление смысла.</p>
       </article>
     </div>
-    <p class="domovoy rv">А дома вас ждёт Домовой: порядок, тепло, безопасность. Дом как опора психики и жизни.</p>
   </div></section>
 
   <section class="kart komu">
@@ -415,57 +491,46 @@
   <section class="len prog" id="jla-programma"><div class="wrap">
     <h2 class="slova rv">Программа</h2>
     <div class="format casc rv">
-      <p><b>12 уроков</b>по одному в день или через день</p>
+      <p><b>18 уроков</b>по одному в день или через день</p>
       <p><b>3 живых эфира</b>старт, середина и закрытие</p>
       <p><b>Дневник Святок</b>сны, знаки, состояние, запрос, ответы. В каждом уроке одна ключевая идея, одна практика на 10–20 минут и «шаг в реальность», чтобы не улетать в мистику</p>
     </div>
     <div class="prog-grid"><div class="nitka"><i class="hod" aria-hidden="true"></i>
-      <div class="modul"><h3>Врата Святок: безопасность и настрой</h3><img class="mpic" src="img/vrata.jpg" alt="Приоткрытые резные ворота в зимнем лесу, из них льётся свет" loading="lazy">
-        <details open><summary><small>Урок 1</small>Что такое ангелотерапия по‑славянски</summary><div class="in">
-          <ul class="marks"><li>Кто такие «ангелы» в славянском коде: Зори, Берегини, Родовые Покровители, Домовой, Велес как проводник и хранитель мудрости</li><li>Правила безопасности (не уходить в страх, не делать резкие чистки в нестабильном состоянии)</li></ul>
-          <p class="prak"><b>Практика:</b> «Круг света» (дыхание + фраза намерения + граница: что впускаю, что нет)</p></div></details>
-        <details><summary><small>Урок 2</small>Родовой Хранитель: как почувствовать опору рода без долга и вины</summary><div class="in">
-          <ul class="marks"><li>Отличие опоры рода от «родового долга»</li><li>Как вернуть себе чувство «я не одна»</li></ul>
-          <p class="prak"><b>Практика:</b> «Свеча рода» + короткое обращение «прошу благословения на мой путь»</p></div></details>
-        <details><summary><small>Урок 3</small>Контейнер Святок: чтобы вас не качало</summary><div class="in">
-          <ul class="marks"><li>Почему в Святки обостряются тревога, сны, эмоции (психика + сезонность + усталость)</li><li>Создаём личный контейнер: место силы дома</li></ul>
-          <p class="prak"><b>Практика:</b> «Алтарь тишины» (стол или полка: вода, свеча, нить) + правило 10 минут тишины в день</p></div></details>
+      <div class="modul"><small class="nomer">Модуль 1</small><h3>Световой код и родовая сеть</h3><img class="mpic" src="img/vrata.jpg" alt="Приоткрытые резные ворота, из них на снег льётся тёплый свет" loading="lazy">
+        <ol class="uroki"><li><small>Урок 1</small>Что такое световая сеть Рода: традиция, психология, нейрофизиология</li><li><small>Урок 2</small>Диагностика: где вы потеряли свет (деньги, здоровье, отношения, смысл)</li><li><small>Урок 3</small>«Контейнер Святок»: правила безопасности и укрепление нервной системы</li></ol>
       </div>
-      <div class="modul"><h3>Велес: мудрость, знаки, достаток</h3><img class="mpic" src="img/veles.jpg" alt="Велес с посохом, рядом медведь" loading="lazy">
-        <details><summary><small>Урок 4</small>Велесовы Святки: как читать знаки, а не накручивать себя</summary><div class="in">
-          <ul class="marks"><li>Разница между интуицией и тревогой</li><li>Как отличать «знак» от «страшилки»</li></ul>
-          <p class="prak"><b>Практика:</b> «3 фильтра знака» (тело, повтор, польза) + дневник наблюдений</p></div></details>
-        <details><summary><small>Урок 5</small>Сны Святок: язык бессознательного и рода</summary><div class="in">
-          <ul class="marks"><li>Почему в это время снится сильнее</li><li>Как сны помогают понять узел года</li></ul>
-          <p class="prak"><b>Практика:</b> «Три вопроса ко сну» (о чём предупреждает, что исцеляет, какой шаг просит) + мягкая техника перед сном на успокоение нервной системы</p></div></details>
-        <details><summary><small>Урок 6</small>Достаток по‑Велесу: обмен без стыда</summary><div class="in">
-          <ul class="marks"><li>Родовые сценарии «деньги опасны», «просить стыдно», «надо терпеть»</li><li>Деньги как энергия обмена: беру и даю без саморазрушения</li></ul>
-          <p class="prak"><b>Практика:</b> 2 колонки «как в роду / как выбираю я» + 1 финансовый шаг (учёт, просьба, цена, отложить)</p></div></details>
+      <div class="modul"><small class="nomer">Модуль 2</small><h3>Велес: деньги и предназначение</h3><img class="mpic" src="img/veles.jpg" alt="Велес с посохом, за его плечом медведь" loading="lazy">
+        <ol class="uroki"><li><small>Урок 4</small>Сценарии «деньги опасны», «брать стыдно», «просить нельзя»: род и мозг</li><li><small>Урок 5</small>Практика Велеса «Открыть код к деньгам»: символ, тело, действие</li><li><small>Урок 6</small>«Мой дар» и предназначение: как монетизировать без самоуничтожения</li></ol>
+        <details open><summary>Что изменится</summary><div class="in">
+          <ul class="marks"><li>пробуждение «генетического кода к деньгам»: снятие запрета «деньги опасны», «не для меня»</li><li>ясность: «в чём моя сила, что я могу давать миру»</li><li>1–2 устойчивых финансовых действия: цена, просьба, договор, план</li></ul>
+          <p class="prak"><b>Современным языком:</b> работа с убеждениями о деньгах (когнитивно-поведенческий подход), стыд и страх брать, внутренние запреты; телесная регуляция тревоги, чтобы не сливаться в «самотёк»; поведенческие шаги</p></div></details>
       </div>
-      <div class="modul"><h3>Берегини и границы: защита поля и дома</h3><img class="mpic" src="img/bereginya.jpg" alt="Три берегини на берегу реки" loading="lazy">
-        <details><summary><small>Урок 7</small>Берегини: ваши внутренние стражи</summary><div class="in">
-          <ul class="marks"><li>Берегиня как архетип «заботы и границы», а не «жертвы»</li><li>Как включать защитный режим без агрессии</li></ul>
-          <p class="prak"><b>Практика:</b> «Порог и спина» (телесная граница: стопы, спина, выдох) + фраза «мне так не подходит»</p></div></details>
-        <details><summary><small>Урок 8</small>Домовой — ангел дома: порядок, тепло, безопасность</summary><div class="in">
-          <ul class="marks"><li>Дом как продолжение психики: почему без дома‑контейнера тревога растёт</li></ul>
-          <p class="prak"><b>Практика:</b> «Укладывание дома на ночь» (малый ритуал порядка: 7 минут, 1 зона) + благодарность дому</p></div></details>
-        <details><summary><small>Урок 9</small>Снять чужое влияние: инфополе, люди, токсичные связи</summary><div class="in">
-          <ul class="marks"><li>Современный вариант «сглаза»: перегруз чужими эмоциями, новостями, конфликтами</li></ul>
-          <p class="prak"><b>Практика:</b> «Солевой щит» (вода + соль + умывание или окропление) + правило инфогигиены на 3 дня</p></div></details>
+      <div class="modul"><small class="nomer">Модуль 3</small><h3>Макошь: судьба и выбор</h3><img class="mpic" src="img/makosh.jpg" alt="Макошь прядёт красную нить у окна" loading="lazy">
+        <ol class="uroki"><li><small>Урок 7</small>Вожжи судьбы: выход из внешнего локуса контроля</li><li><small>Урок 8</small>Притяжение событий: как решения создают «поле» (границы, выбор, действия)</li><li><small>Урок 9</small>Полотно жизни (деньги, отношения, здоровье): переплетение нового сценария</li></ol>
+        <details><summary>Что изменится</summary><div class="in">
+          <ul class="marks"><li>«где бы я ни была, у меня есть выбор»</li><li>выстраивание «нити событий»: что закрыть, что начать, кого впускать и не впускать</li><li>меньше тревоги и больше управления жизнью</li></ul>
+          <p class="prak"><b>Современным языком:</b> локус контроля, работа с незавершённым (гештальт), выход из выученной беспомощности, формирование намерения и план «1% шагов»</p></div></details>
       </div>
-      <div class="modul"><h3>Макошь: переплести судьбу на новый солнечный круг</h3><img class="mpic" src="img/makosh.jpg" alt="Макошь прядёт красную нить" loading="lazy">
-        <details><summary><small>Урок 10</small>Нить Макоши: вернуть субъектность</summary><div class="in">
-          <ul class="marks"><li>«Жизнь происходит сама» как потеря нити</li><li>Как перепрошить через маленькие решения</li></ul>
-          <p class="prak"><b>Практика:</b> «Вожжи» (ладонь на грудь и живот + фраза «я выбираю» + 1 шаг за 24 часа)</p></div></details>
-        <details><summary><small>Урок 11</small>Полотно жизни: деньги — отношения — здоровье</summary><div class="in">
-          <ul class="marks"><li>Почему эти 3 сферы связаны в родовой системе</li></ul>
-          <p class="prak"><b>Практика:</b> диагностика 0–10 по трём сферам + 1 действие в каждой (микро‑шаг)</p></div></details>
-        <details><summary><small>Урок 12</small>Закрытие Святок: печать света</summary><div class="in">
-          <ul class="marks"><li>Как не откатиться после волшебного периода</li><li>40‑дневное закрепление (малые ежедневные действия)</li></ul>
-          <p class="prak"><b>Практика:</b> «Обет света» (1 правило, 1 граница, 1 действие) + благодарность Роду и Хранителям</p></div></details>
+      <div class="modul"><small class="nomer">Модуль 4</small><h3>Берегини: здоровье и купол</h3><img class="mpic" src="img/bereginya.jpg" alt="Три берегини на берегу лесной реки" loading="lazy">
+        <ol class="uroki"><li><small>Урок 10</small>Купол Берегинь: границы с людьми, инфопотоком, страхом</li><li><small>Урок 11</small>Тело как союзник: восстановление «окна толерантности», сон, дыхание, опора</li><li><small>Урок 12</small>Антивирусная психика: как стресс влияет на иммунитет и что реально помогает</li></ol>
+        <details><summary>Что изменится</summary><div class="in">
+          <ul class="marks"><li>«купол»: устойчивые границы с людьми и информацией</li><li>план заботы о теле без надлома и без вины</li></ul>
+          <p class="prak"><b>Современным языком:</b> травма-информированный подход, телесные практики, работа с границами и безопасностью, «окно толерантности»</p></div></details>
+      </div>
+      <div class="modul"><small class="nomer">Модуль 5</small><h3>Домовой: тыл, семья, дом</h3><img class="mpic" src="img/domovoy.jpg" alt="Домовой с ключом и хлебом у тёплой печи, рядом спит рыжий кот" loading="lazy">
+        <ol class="uroki"><li><small>Урок 13</small>Дом как продолжение психики: порядок без перфекционизма</li><li><small>Урок 14</small>Семейный лад: правила, которые снижают конфликты</li><li><small>Урок 15</small>Ритуал «Тыл»: как сделать дом местом восстановления</li></ol>
+        <details><summary>Что изменится</summary><div class="in">
+          <ul class="marks"><li>дом как опора: режим, порядок, «закрытые хвосты»</li><li>меньше конфликтов «на пустом месте»</li><li>чувство защищённости и стабильности</li></ul>
+          <p class="prak"><b>Современным языком:</b> среда влияет на нервную систему; дом как контейнер безопасности; ритуалы порядка снижают тревогу и усиливают самоэффективность</p></div></details>
+      </div>
+      <div class="modul"><small class="nomer">Модуль 6</small><h3>Зоря: кокон света и закрепление</h3><img class="mpic" src="img/zorya.jpg" alt="Зоря в розово-золотой шали на краю заснеженного поля, на рассвете" loading="lazy">
+        <ol class="uroki"><li><small>Урок 16</small>Кокон света: утренний и вечерний протокол «Живу»</li><li><small>Урок 17</small>Смысл и интерес: возвращение радости через малые действия</li><li><small>Урок 18</small>Закрепление на 40 дней, чтобы не откатиться: план света</li></ol>
+        <details><summary>Что изменится</summary><div class="in">
+          <ul class="marks"><li>«кокон света»: регулярная практика, которая стабилизирует</li><li>меньше пустоты и больше живости</li><li>возвращение вкуса к жизни и уверенности в себе</li></ul>
+          <p class="prak"><b>Современным языком:</b> ресурсная терапия, внутренний опекун, самосострадание, работа с вниманием и «перепрошивка» утреннего и вечернего состояния</p></div></details>
       </div>
     </div>
-    <aside class="prog-okno" aria-hidden="true"><div><img src="img/vrata.jpg" alt="" loading="lazy"><img src="img/veles.jpg" alt="" loading="lazy"><img src="img/bereginya.jpg" alt="" loading="lazy"><img src="img/makosh.jpg" alt="" loading="lazy"></div></aside></div>
+    <aside class="prog-okno" aria-hidden="true"><div><img src="img/vrata.jpg" alt="" loading="lazy"><img src="img/veles.jpg" alt="" loading="lazy"><img src="img/makosh.jpg" alt="" loading="lazy"><img src="img/bereginya.jpg" alt="" loading="lazy"><img src="img/domovoy.jpg" alt="" loading="lazy"><img src="img/zorya.jpg" alt="" loading="lazy"></div></aside></div>
     <div class="efiry">
       <h3 class="rv" style="margin-bottom:22px">Живые эфиры</h3>
       <ol class="casc rv">
@@ -476,18 +541,19 @@
     </div>
   </div></section>
 
-  <section class="kart itog">
+  <section class="kart levo itog">
     <img class="fon" data-ogni="luna .72 .36 .5" src="img/set-roda.jpg" alt="Древо рода: в ветвях старого дуба золотые нити соединяют огоньки" loading="lazy">
     <canvas data-vid="set" aria-hidden="true"></canvas>
     <div class="wrap"><div class="txt">
     <h2 class="slova rv">Что вы получите на выходе</h2>
+    <p class="lead rv">После курса вы:</p>
     <ul class="casc rv">
-      <li><b>«Я не одна»</b><br>включённая световая сеть Рода</li>
-      <li><b>Спокойнее нервная система</b><br>меньше качелей, больше ясности</li>
-      <li><b>Навык читать сны и знаки</b><br>без накрутки и страха</li>
-      <li><b>Новая настройка обмена и денег</b><br>без стыда «брать» и без самонаказания</li>
-      <li><b>Личный «якорь света»</b><br>короткий ритуал, который возвращает вас к себе за 3–7 минут</li>
-      <li><b>План закрепления на 40 дней</b><br>чтобы не откатиться</li>
+      <li><b>Световая сеть</b><br>включите родовую световую сеть как внутреннюю опору («меня держит»)</li>
+      <li><b>Нить Макоши</b><br>почувствуете, что у вас есть выбор и управление</li>
+      <li><b>Сила Велеса</b><br>начнёте выравнивать деньги и обмен без стыда и страха</li>
+      <li><b>Купол Берегинь</b><br>укрепите границы и состояние безопасности</li>
+      <li><b>Домовой</b><br>соберёте дом как тыл</li>
+      <li><b>Зоря</b><br>восстановите внутренний свет и интерес к жизни</li>
     </ul>
   </div></div></section>
 
@@ -504,7 +570,7 @@
           <h3>Макошь</h3>
           <p class="kak">Самостоятельный: нить в ваших руках</p>
           <ul class="marks">
-            <li>12 уроков с практиками</li>
+            <li>18 уроков с практиками</li>
             <li>Дневник Святок</li>
             <li>План закрепления на 40 дней</li>
             <li><span class="todo">Эфиры входят? уточнить</span></li>
@@ -523,7 +589,7 @@
           <h3>Берегини</h3>
           <p class="kak">С кураторами: вас поддерживают по дороге</p>
           <ul class="marks">
-            <li>12 уроков с практиками</li>
+            <li>18 уроков с практиками</li>
             <li>Дневник Святок</li>
             <li>План закрепления на 40 дней</li>
             <li>3 живых эфира</li>
@@ -544,7 +610,7 @@
           <h3>Велес</h3>
           <p class="kak">С Юлией лично: рядом проводник</p>
           <ul class="marks">
-            <li>12 уроков с практиками</li>
+            <li>18 уроков с практиками</li>
             <li>Дневник Святок</li>
             <li>План закрепления на 40 дней</li>
             <li>3 живых эфира</li>
@@ -603,7 +669,7 @@
   </section>
 
   <footer><div class="wrap">
-    <p class="vazhno">Важно: курс является практикой психологической самоподдержки и саморефлексии.</p>
+    <p class="vazhno">Важно: курс является практикой психологической самоподдержки и саморефлексии. Он не заменяет консультацию врача.</p>
     <a class="logo izh" href="https://julialeus.ru">Юлия Леус</a>
     <nav>
       <a href="https://vk.ru/bioenerji" target="_blank" rel="noopener">ЯРГА ВКонтакте</a>
@@ -616,9 +682,9 @@
 // Без двойного амперсанда: WordPress портит его при вставке страницы.
 (function () {
   var root = document.getElementById('jla');
+  if (!root) return;
   // предзаказ действует до 3 января включительно по Москве
   if (Date.now() >= Date.parse('2027-01-04T00:00:00+03:00')) root.classList.add('bez-ran');
-  if (!root) return;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   root.querySelectorAll('a[href^="#jla-"]').forEach(function (a) {
     a.addEventListener('click', function (e) {
