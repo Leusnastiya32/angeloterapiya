@@ -388,7 +388,7 @@ body { margin: 0; background: #0C1814; overflow-x: hidden; }
 
 <div id="jla">
   <section class="hero">
-    <img class="bg" data-ogni="luna .82 .2 .30; .85 .585 .20" src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-veles-sapogi.jpg" alt="Велес с фонарём на заснеженной тропе в ночном лесу">
+    <img class="bg" data-ogni="luna .82 .2 .30; .85 .585 .20" src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-veles-sapogi.jpg" alt="Велес с фонарём на заснеженной тропе в ночном лесу">
     <canvas data-vid="sneg" aria-hidden="true"></canvas>
     <header class="top"><div class="wrap">
       <a class="logo izh" href="https://julialeus.ru">Юлия Леус</a>
@@ -418,13 +418,13 @@ body { margin: 0; background: #0C1814; overflow-x: hidden; }
     <h2 class="slova rv">Январь‑февраль</h2>
       <p class="rv">В традиции это самое «тонкое» время: усиливаются сны, знаки, чувства, память.</p>
       <div class="dve">
-        <p class="rv"><img src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-v-trevoga.jpg" alt="Метель в сумерках между берёз" loading="lazy"><span>Либо вы входите туда на тревоге — и вас качает.</span></p>
-        <p class="rv"><img src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-v-opora.jpg" alt="Открытые ворота, из них на снег льётся тёплый свет" loading="lazy"><span>Либо вы входите туда с опорой — и перепрошиваете свой год.</span></p>
+        <p class="rv"><img src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-v-trevoga.jpg" alt="Метель в сумерках между берёз" loading="lazy"><span>Либо вы входите туда на тревоге — и вас качает.</span></p>
+        <p class="rv"><img src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-v-opora.jpg" alt="Открытые ворота, из них на снег льётся тёплый свет" loading="lazy"><span>Либо вы входите туда с опорой — и перепрошиваете свой год.</span></p>
       </div>
   </div></section>
 
   <section class="kart levo seychas">
-    <img class="fon" data-ogni=".937 .352 .09" src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-seychas.jpg" alt="Женщина идёт сквозь метель к далёкому тёплому окну" loading="lazy">
+    <img class="fon" data-ogni=".937 .352 .09" src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-seychas.jpg" alt="Женщина идёт сквозь метель к далёкому тёплому окну" loading="lazy">
     <canvas data-vid="sneg" aria-hidden="true"></canvas>
     <div class="wrap"><div class="txt">
       <h2 class="slova rv">Почему это нужно сейчас</h2>
@@ -443,24 +443,24 @@ body { margin: 0; background: #0C1814; overflow-x: hidden; }
   </section>
 
   <section class="dom">
-    <img data-ogni=".816 .375 .15; .6 .43 .16" src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-dom.jpg" alt="Свеча, чаша воды и красная нить у замёрзшего окна, в глубине избы сидит домовой" loading="lazy">
+    <img data-ogni=".816 .375 .15; .6 .43 .16" src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-dom.jpg" alt="Свеча, чаша воды и красная нить у замёрзшего окна, в глубине избы сидит домовой" loading="lazy">
     <div class="wrap"><div class="txt">
       <h2 class="slova rv">Что такое «ангелотерапия по‑славянски»</h2>
       <p class="rv">Это система поддержки через славянских Хранителей. Они работают как <b>архетипы</b> и включают внутри опору, выбор, защиту, достаток, смысл.</p>
       <p class="rv">Курс ведёт по пяти шагам:</p>
       <ol class="cep">
-        <li><span class="krug"><img src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-sh-simvol.jpg" alt="" loading="lazy"></span><b>символ</b></li>
-        <li><span class="krug"><img src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-sh-telo.jpg" alt="" loading="lazy"></span><b>тело</b></li>
-        <li><span class="krug"><img src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-sh-reshenie.jpg" alt="" loading="lazy"></span><b>решение</b></li>
-        <li><span class="krug"><img src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-sh-deystvie.jpg" alt="" loading="lazy"></span><b>действие</b></li>
-        <li><span class="krug"><img src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-sh-zakreplenie.jpg" alt="" loading="lazy"></span><b>закрепление</b></li>
+        <li><span class="krug"><img src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-sh-simvol.jpg" alt="" loading="lazy"></span><b>символ</b></li>
+        <li><span class="krug"><img src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-sh-telo.jpg" alt="" loading="lazy"></span><b>тело</b></li>
+        <li><span class="krug"><img src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-sh-reshenie.jpg" alt="" loading="lazy"></span><b>решение</b></li>
+        <li><span class="krug"><img src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-sh-deystvie.jpg" alt="" loading="lazy"></span><b>действие</b></li>
+        <li><span class="krug"><img src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-sh-zakreplenie.jpg" alt="" loading="lazy"></span><b>закрепление</b></li>
       </ol>
       <p class="lead rv">Вы возвращаете себе то, что уже есть: способность держать свет.</p>
     </div></div>
   </section>
 
   <section class="kart levo rod">
-    <img class="fon" data-ogni=".533 .79 .2" src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-rod.jpg" alt="За женщиной стоят её предки, золотая нить идёт из рук в руки" loading="lazy">
+    <img class="fon" data-ogni=".533 .79 .2" src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-rod.jpg" alt="За женщиной стоят её предки, золотая нить идёт из рук в руки" loading="lazy">
     <canvas data-vid="iskry" aria-hidden="true"></canvas>
     <div class="wrap"><div class="txt">
       <h2 class="slova rv">Родовая световая сеть</h2>
@@ -474,31 +474,31 @@ body { margin: 0; background: #0C1814; overflow-x: hidden; }
     <h2 class="slova rv">Главные Хранители курса</h2>
     <div class="tri">
       <article class="rv">
-        <div class="pic"><img src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-veles.jpg" alt="Велес с посохом, за его плечом медведь" loading="lazy"></div>
+        <div class="pic"><img src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-veles.jpg" alt="Велес с посохом, за его плечом медведь" loading="lazy"></div>
         <h3>Велес</h3>
         <p class="kto">бог денег и предназначения</p>
         <p>Достаток, ценность труда, путь и призвание.</p>
       </article>
       <article class="rv">
-        <div class="pic"><img data-ogni=".045 .45 .3" src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-makosh.jpg" alt="Макошь прядёт красную нить у окна" loading="lazy"></div>
+        <div class="pic"><img data-ogni=".045 .45 .3" src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-makosh.jpg" alt="Макошь прядёт красную нить у окна" loading="lazy"></div>
         <h3>Макошь</h3>
         <p class="kto">богиня судьбы</p>
         <p>Выбор, ясные решения, выход из «обстоятельства рулят».</p>
       </article>
       <article class="rv">
-        <div class="pic"><img src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-bereginya.jpg" alt="Три берегини на берегу лесной реки" loading="lazy"></div>
+        <div class="pic"><img src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-bereginya.jpg" alt="Три берегини на берегу лесной реки" loading="lazy"></div>
         <h3>Берегини</h3>
         <p class="kto">хранители жизни</p>
         <p>Безопасность, защита, восстановление границ.</p>
       </article>
       <article class="rv">
-        <div class="pic"><img data-ogni=".89 .36 .5" src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-domovoy.jpg" alt="Домовой с ключом и хлебом у тёплой печи" loading="lazy"></div>
+        <div class="pic"><img data-ogni=".89 .36 .5" src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-domovoy.jpg" alt="Домовой с ключом и хлебом у тёплой печи" loading="lazy"></div>
         <h3>Домовой</h3>
         <p class="kto">хранитель семьи и жилья</p>
         <p>Семейный мир и ощущение «у меня есть тыл».</p>
       </article>
       <article class="rv">
-        <div class="pic"><img src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-zorya.jpg" alt="Зоря на краю заснеженного поля на рассвете" loading="lazy"></div>
+        <div class="pic"><img src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-zorya.jpg" alt="Зоря на краю заснеженного поля на рассвете" loading="lazy"></div>
         <h3>Зоря</h3>
         <p class="kto">опора внутреннего света</p>
         <p>Надежда, интерес к жизни, способность радоваться.</p>
@@ -507,7 +507,7 @@ body { margin: 0; background: #0C1814; overflow-x: hidden; }
   </div></section>
 
   <section class="kart komu">
-    <img class="fon" src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-komu.jpg" alt="" loading="lazy">
+    <img class="fon" src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-komu.jpg" alt="" loading="lazy">
     <div class="wrap">
       <div><h2 class="slova rv">Кому особенно подойдёт курс</h2><p class="lead rv">Если вы узнаёте себя:</p></div>
       <ul class="marks casc rv">
@@ -522,7 +522,7 @@ body { margin: 0; background: #0C1814; overflow-x: hidden; }
   </section>
 
   <section class="len prog" id="jla-programma">
-    <div class="nebo" aria-hidden="true"><div><picture><source media="(max-width: 859px)" srcset="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-utro-tel.jpg"><img src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-utro.jpg" alt=""></picture><canvas data-vid="iskry"></canvas></div></div>
+    <div class="nebo" aria-hidden="true"><div><picture><source media="(max-width: 859px)" srcset="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-utro-tel.jpg"><img src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-utro.jpg" alt=""></picture><canvas data-vid="iskry"></canvas></div></div>
     <div class="wrap">
     <h2 class="slova rv">Программа</h2>
     <div class="format casc rv">
@@ -530,7 +530,7 @@ body { margin: 0; background: #0C1814; overflow-x: hidden; }
       <p><b>Дневник Святок</b>сны, знаки, ответы. В каждом уроке одна идея и одна практика на 10–20 минут</p>
     </div>
     <div class="prog-grid"><div class="nitka"><i class="hod" aria-hidden="true"></i>
-      <div class="modul"><small class="nomer">Модуль 1</small><h3>Световой код и родовая сеть</h3><img class="mpic" src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-vrata.jpg" alt="Приоткрытые резные ворота, из них на снег льётся тёплый свет" loading="lazy">
+      <div class="modul"><small class="nomer">Модуль 1</small><h3>Световой код и родовая сеть</h3><img class="mpic" src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-vrata.jpg" alt="Приоткрытые резные ворота, из них на снег льётся тёплый свет" loading="lazy">
         <details><summary><span class="otkr">Подробнее</span><span class="zakr">Свернуть</span></summary><div class="in">
           <h4>Уроки</h4>
           <ol class="uroki"><li><small>Урок 1</small>Что такое световая сеть Рода</li><li><small>Урок 2</small>Диагностика: где вы потеряли свет</li><li><small>Урок 3</small>«Контейнер Святок»: правила безопасности</li></ol>
@@ -538,7 +538,7 @@ body { margin: 0; background: #0C1814; overflow-x: hidden; }
           <ul class="marks"><li>родовая световая сеть становится внутренней опорой: «меня держит»</li><li>видно, где вы потеряли свет: деньги, здоровье, отношения или смысл</li><li>есть правила безопасности на Святки и опора для нервной системы</li></ul>
           <p class="prak"><b>Современным языком:</b> наследуемые стратегии выживания и родовые сценарии; внутренние ресурсные фигуры: хранитель, взрослый, защитник, наставник; укрепление нервной системы</p></div></details>
       </div>
-      <div class="modul"><small class="nomer">Модуль 2</small><h3>Велес: деньги и предназначение</h3><img class="mpic" src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-veles.jpg" alt="Велес с посохом, за его плечом медведь" loading="lazy">
+      <div class="modul"><small class="nomer">Модуль 2</small><h3>Велес: деньги и предназначение</h3><img class="mpic" src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-veles.jpg" alt="Велес с посохом, за его плечом медведь" loading="lazy">
         <details><summary><span class="otkr">Подробнее</span><span class="zakr">Свернуть</span></summary><div class="in">
           <h4>Уроки</h4>
           <ol class="uroki"><li><small>Урок 4</small>Сценарии «деньги опасны» и «брать стыдно»</li><li><small>Урок 5</small>Практика Велеса «Открыть код к деньгам»</li><li><small>Урок 6</small>«Мой дар» и предназначение</li></ol>
@@ -546,7 +546,7 @@ body { margin: 0; background: #0C1814; overflow-x: hidden; }
           <ul class="marks"><li>пробуждение «генетического кода к деньгам»: снятие запрета «деньги опасны», «не для меня»</li><li>ясность: «в чём моя сила, что я могу давать миру»</li><li>1–2 устойчивых финансовых действия: цена, просьба, договор, план</li></ul>
           <p class="prak"><b>Современным языком:</b> работа с убеждениями о деньгах (когнитивно-поведенческий подход), стыд и страх брать, внутренние запреты; телесная регуляция тревоги, чтобы не сливаться в «самотёк»; поведенческие шаги</p></div></details>
       </div>
-      <div class="modul"><small class="nomer">Модуль 3</small><h3>Макошь: судьба и выбор</h3><img class="mpic" src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-makosh.jpg" alt="Макошь прядёт красную нить у окна" loading="lazy">
+      <div class="modul"><small class="nomer">Модуль 3</small><h3>Макошь: судьба и выбор</h3><img class="mpic" src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-makosh.jpg" alt="Макошь прядёт красную нить у окна" loading="lazy">
         <details><summary><span class="otkr">Подробнее</span><span class="zakr">Свернуть</span></summary><div class="in">
           <h4>Уроки</h4>
           <ol class="uroki"><li><small>Урок 7</small>Вожжи судьбы: как вернуть управление себе</li><li><small>Урок 8</small>Притяжение событий: как решения создают «поле»</li><li><small>Урок 9</small>Полотно жизни: деньги, отношения, здоровье</li></ol>
@@ -554,7 +554,7 @@ body { margin: 0; background: #0C1814; overflow-x: hidden; }
           <ul class="marks"><li>«где бы я ни была, у меня есть выбор»</li><li>выстраивание «нити событий»: что закрыть, что начать, кого впускать и не впускать</li><li>меньше тревоги и больше управления жизнью</li></ul>
           <p class="prak"><b>Современным языком:</b> локус контроля, работа с незавершённым (гештальт), выход из выученной беспомощности, формирование намерения и план «1% шагов»</p></div></details>
       </div>
-      <div class="modul"><small class="nomer">Модуль 4</small><h3>Берегини: здоровье и купол</h3><img class="mpic" src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-bereginya.jpg" alt="Три берегини на берегу лесной реки" loading="lazy">
+      <div class="modul"><small class="nomer">Модуль 4</small><h3>Берегини: здоровье и купол</h3><img class="mpic" src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-bereginya.jpg" alt="Три берегини на берегу лесной реки" loading="lazy">
         <details><summary><span class="otkr">Подробнее</span><span class="zakr">Свернуть</span></summary><div class="in">
           <h4>Уроки</h4>
           <ol class="uroki"><li><small>Урок 10</small>Купол Берегинь: границы с людьми и инфопотоком</li><li><small>Урок 11</small>Тело как союзник: сон, дыхание, опора</li><li><small>Урок 12</small>Антивирусная психика: стресс и иммунитет</li></ol>
@@ -562,7 +562,7 @@ body { margin: 0; background: #0C1814; overflow-x: hidden; }
           <ul class="marks"><li>«купол»: устойчивые границы с людьми и информацией</li><li>план заботы о теле без надлома и без вины</li></ul>
           <p class="prak"><b>Современным языком:</b> травма-информированный подход, телесные практики, работа с границами и безопасностью, «окно толерантности»</p></div></details>
       </div>
-      <div class="modul"><small class="nomer">Модуль 5</small><h3>Домовой: тыл, семья, дом</h3><img class="mpic" src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-domovoy.jpg" alt="Домовой с ключом и хлебом у тёплой печи, рядом спит рыжий кот" loading="lazy">
+      <div class="modul"><small class="nomer">Модуль 5</small><h3>Домовой: тыл, семья, дом</h3><img class="mpic" src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-domovoy.jpg" alt="Домовой с ключом и хлебом у тёплой печи, рядом спит рыжий кот" loading="lazy">
         <details><summary><span class="otkr">Подробнее</span><span class="zakr">Свернуть</span></summary><div class="in">
           <h4>Уроки</h4>
           <ol class="uroki"><li><small>Урок 13</small>Дом как продолжение психики: порядок без перфекционизма</li><li><small>Урок 14</small>Семейный лад: правила, которые снижают конфликты</li><li><small>Урок 15</small>Ритуал «Тыл»: дом как место восстановления</li></ol>
@@ -570,7 +570,7 @@ body { margin: 0; background: #0C1814; overflow-x: hidden; }
           <ul class="marks"><li>дом как опора: режим, порядок, «закрытые хвосты»</li><li>меньше конфликтов «на пустом месте»</li><li>чувство защищённости и стабильности</li></ul>
           <p class="prak"><b>Современным языком:</b> среда влияет на нервную систему; дом как контейнер безопасности; ритуалы порядка снижают тревогу и усиливают самоэффективность</p></div></details>
       </div>
-      <div class="modul"><small class="nomer">Модуль 6</small><h3>Зоря: кокон света и закрепление</h3><img class="mpic" src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-zorya.jpg" alt="Зоря в розово-золотой шали на краю заснеженного поля, на рассвете" loading="lazy">
+      <div class="modul"><small class="nomer">Модуль 6</small><h3>Зоря: кокон света и закрепление</h3><img class="mpic" src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-zorya.jpg" alt="Зоря в розово-золотой шали на краю заснеженного поля, на рассвете" loading="lazy">
         <details><summary><span class="otkr">Подробнее</span><span class="zakr">Свернуть</span></summary><div class="in">
           <h4>Уроки</h4>
           <ol class="uroki"><li><small>Урок 16</small>Кокон света: утренний и вечерний протокол «Живу»</li><li><small>Урок 17</small>Возвращение радости через малые действия</li><li><small>Урок 18</small>План света на 40 дней, чтобы не откатиться</li></ol>
@@ -579,11 +579,11 @@ body { margin: 0; background: #0C1814; overflow-x: hidden; }
           <p class="prak"><b>Современным языком:</b> ресурсная терапия, внутренний опекун, самосострадание, работа с вниманием и «перепрошивка» утреннего и вечернего состояния</p></div></details>
       </div>
     </div>
-    <aside class="prog-okno" aria-hidden="true"><div><img src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-vrata.jpg" alt="" loading="lazy"><img src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-veles.jpg" alt="" loading="lazy"><img src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-makosh.jpg" alt="" loading="lazy"><img src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-bereginya.jpg" alt="" loading="lazy"><img src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-domovoy.jpg" alt="" loading="lazy"><img src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-zorya.jpg" alt="" loading="lazy"></div></aside></div>
+    <aside class="prog-okno" aria-hidden="true"><div><img src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-vrata.jpg" alt="" loading="lazy"><img src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-veles.jpg" alt="" loading="lazy"><img src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-makosh.jpg" alt="" loading="lazy"><img src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-bereginya.jpg" alt="" loading="lazy"><img src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-domovoy.jpg" alt="" loading="lazy"><img src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-zorya.jpg" alt="" loading="lazy"></div></aside></div>
   </div></section>
 
   <section class="kart levo itog">
-    <img class="fon" data-ogni="luna .72 .36 .5" src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-set-roda.jpg" alt="Древо рода: в ветвях старого дуба золотые нити соединяют огоньки" loading="lazy">
+    <img class="fon" data-ogni="luna .72 .36 .5" src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-set-roda.jpg" alt="Древо рода: в ветвях старого дуба золотые нити соединяют огоньки" loading="lazy">
     <canvas data-vid="set" aria-hidden="true"></canvas>
     <div class="wrap"><div class="txt">
     <h2 class="slova rv">Что вы получите на выходе</h2>
@@ -599,14 +599,14 @@ body { margin: 0; background: #0C1814; overflow-x: hidden; }
   </div></div></section>
 
   <section class="kart paket-sec" id="jla-pakety">
-    <img class="fon" data-ogni=".117 .49 .11; .485 .5 .1; .879 .497 .11" src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-tri-puti.jpg" alt="Три тропы с фонарями расходятся в ночном лесу" loading="lazy">
+    <img class="fon" data-ogni=".117 .49 .11; .485 .5 .1; .879 .497 .11" src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-tri-puti.jpg" alt="Три тропы с фонарями расходятся в ночном лесу" loading="lazy">
     <canvas data-vid="sneg" aria-hidden="true"></canvas>
     <div class="wrap">
     <div class="shapka"><h2 class="slova rv">Выберите свой пакет</h2>
     <p class="lead rv">Программа во всех пакетах одна. Разница в бонусах и в том, кто идёт рядом с вами.</p></div>
     <div class="pakety">
       <article class="paket rv">
-        <div class="pic"><img src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-t-makosh.jpg" alt="Макошь за прялкой" loading="lazy"></div>
+        <div class="pic"><img src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-t-makosh.jpg" alt="Макошь за прялкой" loading="lazy"></div>
         <div class="telo">
           <h3>Макошь</h3>
           <p class="kak">Самостоятельный: нить в ваших руках</p>
@@ -625,7 +625,7 @@ body { margin: 0; background: #0C1814; overflow-x: hidden; }
         </div>
       </article>
       <article class="paket rv">
-        <div class="pic"><img src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-t-bereginya.jpg" alt="Три берегини с чашей света" loading="lazy"></div>
+        <div class="pic"><img src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-t-bereginya.jpg" alt="Три берегини с чашей света" loading="lazy"></div>
         <div class="telo">
           <h3>Берегини</h3>
           <p class="kak">С кураторами: вас поддерживают по дороге</p>
@@ -646,7 +646,7 @@ body { margin: 0; background: #0C1814; overflow-x: hidden; }
         </div>
       </article>
       <article class="paket paket--v rv">
-        <div class="pic"><img src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-t-veles.jpg" alt="Велес с фонарём, рядом медведь" loading="lazy"></div>
+        <div class="pic"><img src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-t-veles.jpg" alt="Велес с фонарём, рядом медведь" loading="lazy"></div>
         <div class="telo">
           <h3>Велес</h3>
           <p class="kak">С Юлией лично: рядом проводник</p>
@@ -676,7 +676,7 @@ body { margin: 0; background: #0C1814; overflow-x: hidden; }
     <h2 class="slova rv">Сертификат</h2>
     <p class="lead do rv">После любого пакета можно пройти аттестацию и получить сертификат:</p>
     <div class="scena rv">
-      <img data-ogni=".933 .12 .2" src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-sertifikat.jpg" alt="Сертификат на старом столе рядом со свечой и еловыми ветками" loading="lazy">
+      <img data-ogni=".933 .12 .2" src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-sertifikat.jpg" alt="Сертификат на старом столе рядом со свечой и еловыми ветками" loading="lazy">
       <div class="list">
         <p class="slovo izh">Сертификат</p>
         <p class="prg izh">«Поддерживающая терапия и практики саморефлексии. Создание образа внутренней поддержки»</p>
@@ -688,10 +688,10 @@ body { margin: 0; background: #0C1814; overflow-x: hidden; }
   </div></section>
 
   <section class="kart yulia">
-    <img class="fon" src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-stena.jpg" alt="" loading="lazy">
+    <img class="fon" src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-stena.jpg" alt="" loading="lazy">
     <canvas data-vid="iskry" aria-hidden="true"></canvas>
     <div class="wrap">
-      <img class="foto rv" src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-julia-svecha.jpg" alt="Юлия Леус со свечой в руках" loading="lazy">
+      <img class="foto rv" src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-julia-svecha.jpg" alt="Юлия Леус со свечой в руках" loading="lazy">
       <div class="txt">
         <h2 class="slova rv">Юлия Леус</h2>
         <p class="lead rv">Психолог‑практик с 1998 года, автор образовательных программ, основатель онлайн‑школы «Я — Развитие» и школы живого наследия «ЯРГА».</p>
@@ -700,7 +700,7 @@ body { margin: 0; background: #0C1814; overflow-x: hidden; }
   </section>
 
   <section class="rassvet">
-    <img class="bg" data-ogni="luna .497 .546 .34" src="https://lp.julialeus.ru/wp-content/uploads/2026/12/angeloterapiya-rassvet.jpg" alt="Зимний рассвет над рекой и домом" loading="lazy">
+    <img class="bg" data-ogni="luna .497 .546 .34" src="https://lp.julialeus.ru/wp-content/uploads/angeloterapiya-rassvet.jpg" alt="Зимний рассвет над рекой и домом" loading="lazy">
     <div class="wrap">
       <h2 class="slova rv"><span>Я не одна,</span><span>я в опоре,</span><span>я выбираю</span></h2>
       <div class="btns"><a class="btn" href="#jla-pakety">Выбрать пакет</a></div>
