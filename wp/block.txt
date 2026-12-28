@@ -708,7 +708,6 @@ body { margin: 0; background: #0C1814; overflow-x: hidden; }
   </section>
 
   <footer><div class="wrap">
-    <p class="vazhno">Важно: курс является практикой психологической самоподдержки и саморефлексии. Он не заменяет консультацию врача.</p>
     <a class="logo izh" href="https://julialeus.ru">Юлия Леус</a>
     <nav>
       <a href="https://vk.ru/bioenerji" target="_blank" rel="noopener">ЯРГА ВКонтакте</a>
