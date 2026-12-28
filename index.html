@@ -12,7 +12,7 @@
 </style>
 </head>
 <body>
-<div class="draft-note">Черновик от 26.12. Пунктирной рамкой отмечено то, что нужно уточнить.</div>
+<div class="draft-note">Черновик от 28.12. Пунктирной рамкой отмечено то, что нужно уточнить.</div>
 
 <!-- НАЧАЛО БЛОКА ДЛЯ ELEMENTOR -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -163,7 +163,20 @@
 #jla .paket .marks .plus { color: var(--lgold); font-weight: 500; }
 #jla .paket .marks .plus::before { background: var(--gold); }
 #jla .cena { margin-top: 26px; padding-top: 22px; border-top: 1px solid rgba(212,178,106,.35); text-align: center; }
-#jla .cena .izh { font-size: 30px; line-height: 1.2; margin-bottom: 14px; }
+#jla .cena .izh { font-size: 42px; line-height: 1.1; margin-bottom: 16px; color: var(--lgold); }
+#jla .cena s { font-size: 24px; color: rgba(250,247,239,.72); text-decoration-color: var(--nit); text-decoration-thickness: 2px; white-space: nowrap; }
+#jla .cena .ran { white-space: nowrap; }
+#jla .cena .srok { font-size: 14px; line-height: 1.4; margin-bottom: 6px; white-space: normal; }
+#jla .paket .marks .zag { padding-left: 0; margin-top: 20px; font: 400 21px/1.2 'Monomakh', Georgia, serif; color: var(--gold); }
+#jla .paket .marks .zag::before { display: none; }
+#jla .start b { color: var(--lgold); font-weight: 600; }
+#jla .start .ran { display: block; }
+#jla .att { display: grid; gap: 14px; max-width: 760px; margin: 26px auto 24px; }
+#jla .att p { margin: 0; padding: 18px 22px; border-radius: 18px; background: #12291F; box-shadow: 0 0 0 1px rgba(212,178,106,.4); font-size: 16px; line-height: 1.5; }
+#jla .att b { display: block; font-size: 30px; line-height: 1.2; color: var(--lgold); margin-bottom: 4px; }
+/* с 4 января предзаказ закончился: остаётся только полная цена */
+#jla.bez-ran .ran { display: none; }
+#jla.bez-ran .cena s { font-size: 42px; color: var(--lgold); text-decoration: none; }
 #jla .zagl { display: flex; align-items: center; justify-content: center; min-height: 52px; padding: 10px 14px; border: 1px dashed var(--gold); border-radius: 12px; color: var(--lgold); font-size: 15px; text-align: center; line-height: 1.35; }
 #jla .paket--v { background: linear-gradient(180deg, #24553F, #17382B 62%); }
 /* у пакета с Юлией по рамке бежит золотой свет */
@@ -214,6 +227,7 @@
 @media (min-width: 860px) {
   #jla .pismo .wrap, #jla .vremya .wrap, #jla .komu .wrap { grid-template-columns: 5fr 6fr; gap: 72px; }
   #jla .format { grid-template-columns: 1fr 1fr 1.5fr; gap: 40px; }
+  #jla .att { grid-template-columns: 1fr 1fr; }
   #jla .efiry ol, #jla .pakety, #jla .tri { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   #jla .tri { gap: 32px; align-items: start; }
   #jla .tri article:nth-child(2) { margin-top: 56px; }
@@ -256,6 +270,8 @@
   #jla .itog .fon { position: relative; inset: auto; height: auto; aspect-ratio: 4/3; object-position: 100% 50%; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); margin-bottom: -30px; }
   #jla .itog::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 90px; z-index: -1; background: linear-gradient(#0C1814, rgba(12,24,20,0)); }
   #jla .paket-sec .fon { height: 620px; }
+  #jla .cena .izh { font-size: 37px; }
+  #jla .cena s { font-size: 21px; }
   #jla .pakety { margin-top: 210px; padding: 0 9px; }
   #jla .scena { width: 142%; margin-left: -21%; }
   #jla .list .slovo { font-size: 6.8cqw; }
@@ -317,7 +333,7 @@
       <h1 class="slova rv">Ангелотерапия по&#8209;славянски</h1>
       <p class="kod izh">Световой код рода</p>
       <p class="lead">Свет рода: как включить внутреннюю опору в тёмное время и пройти Святки без тревоги</p>
-      <p><span class="todo">Даты курса: уточнить</span></p>
+      <p class="start"><b>Старт 4 января</b><span class="ran"> Предзаказ от 4 900 ₽ до 3 января включительно</span></p>
       <div class="btns">
         <a class="btn" href="#jla-pakety">Выбрать пакет</a>
         <a class="btn btn--line" href="#jla-programma">Посмотреть программу</a>
@@ -480,7 +496,7 @@
     <canvas data-vid="sneg" aria-hidden="true"></canvas>
     <div class="wrap">
     <div class="shapka"><h2 class="slova rv">Выберите свой пакет</h2>
-    <p class="lead rv">Программа во всех пакетах одна. Разница в том, кто идёт рядом с вами.</p></div>
+    <p class="lead rv">Программа во всех пакетах одна. Разница в бонусах и в том, кто идёт рядом с вами.</p></div>
     <div class="pakety">
       <article class="paket rv">
         <div class="pic"><img src="img/t-makosh.jpg" alt="Макошь за прялкой" loading="lazy"></div>
@@ -492,8 +508,13 @@
             <li>Дневник Святок</li>
             <li>План закрепления на 40 дней</li>
             <li><span class="todo">Эфиры входят? уточнить</span></li>
+            <li class="zag">Бонусы</li>
+            <li class="plus">Заставка на телефон «Световой код Рода»</li>
           </ul>
-          <div class="cena"><p class="izh"><span class="todo">Цена: уточнить</span></p><div class="zagl">Здесь будет кнопка оплаты</div></div>
+          <div class="cena">
+            <p class="srok ran">Предзаказ до 3 января включительно</p>
+            <p class="izh"><span class="ran">4 900 ₽</span> <s class="polnaya">5 900 ₽</s></p>
+            <div class="zagl">Здесь будет кнопка оплаты</div></div>
         </div>
       </article>
       <article class="paket rv">
@@ -506,10 +527,15 @@
             <li>Дневник Святок</li>
             <li>План закрепления на 40 дней</li>
             <li>3 живых эфира</li>
+            <li class="zag">Бонусы</li>
             <li class="plus">Обратная связь от кураторов</li>
-            <li class="plus">Сертификат</li>
+            <li class="plus">3 аудиопрактики «Кокон Света Рода»</li>
+            <li class="plus">Заставка на телефон «Световой код Рода»</li>
           </ul>
-          <div class="cena"><p class="izh"><span class="todo">Цена: уточнить</span></p><div class="zagl">Здесь будет кнопка оплаты</div></div>
+          <div class="cena">
+            <p class="srok ran">Предзаказ до 3 января включительно</p>
+            <p class="izh"><span class="ran">7 999 ₽</span> <s class="polnaya">9 999 ₽</s></p>
+            <div class="zagl">Здесь будет кнопка оплаты</div></div>
         </div>
       </article>
       <article class="paket paket--v rv">
@@ -522,11 +548,18 @@
             <li>Дневник Святок</li>
             <li>План закрепления на 40 дней</li>
             <li>3 живых эфира</li>
+            <li class="zag">Бонусы</li>
             <li class="plus">Обратная связь лично от Юлии Леус</li>
-            <li class="plus">Личная консультация Юлии <span class="todo">длительность: уточнить</span></li>
+            <li class="plus">Алмазные практики Рода на разные состояния</li>
+            <li class="plus">3 аудиопрактики «Кокон Света Рода»</li>
+            <li class="plus">Заставка на телефон «Световой код Рода»</li>
             <li class="plus">Сертификат</li>
+            <li><span class="todo">Консультация входит? уточнить</span></li>
           </ul>
-          <div class="cena"><p class="izh"><span class="todo">Цена: уточнить</span></p><div class="zagl">Здесь будет кнопка оплаты</div></div>
+          <div class="cena">
+            <p class="srok ran">Предзаказ до 3 января включительно</p>
+            <p class="izh"><span class="ran">19 999 ₽</span> <s class="polnaya">25 000 ₽</s></p>
+            <div class="zagl">Здесь будет кнопка оплаты</div></div>
         </div>
       </article>
     </div>
@@ -535,17 +568,18 @@
 
   <section class="sert"><div class="wrap">
     <h2 class="slova rv">Сертификат</h2>
-    <p class="lead do rv">По итогам обучения вы получаете сертификат установленного образца по программе:</p>
+    <p class="lead do rv">Каждый, кто прошёл курс по любому пакету, может пройти аттестацию и получить сертификат о повышении квалификации гос. образца по программе:</p>
     <div class="scena rv">
       <img data-ogni=".933 .12 .2" src="img/sertifikat.jpg" alt="Сертификат на старом столе рядом со свечой и еловыми ветками" loading="lazy">
       <div class="list">
         <p class="slovo izh">Сертификат</p>
-        <p class="prg izh">«Поддерживающая терапия и практики саморефлексии. Создание образа внутренней поддержки через символы»</p>
+        <p class="prg izh">«Поддерживающая терапия и практики саморефлексии. Создание образа внутренней поддержки»</p>
         <p class="shk">Юлия Леус</p>
       </div>
     </div>
-    <p class="fine rv">Выдача сертификата — при выполнении условий обучения и итоговой фиксации практик. Сертификат входит в пакеты «Берегини» и «Велес».</p>
-    <p class="rv" style="margin-top:14px"><span class="todo">Так может выглядеть сертификат, макет уточнить</span></p>
+    <div class="att rv"><p><b class="izh">3 000 ₽</b> аттестация и сертификат для пакетов «Макошь» и «Берегини»</p><p><b class="izh">Уже внутри</b> в пакете «Велес» сертификат входит в стоимость</p></div>
+    <p class="fine rv">Выдача сертификата — при выполнении условий обучения и итоговой фиксации практик.</p>
+    <p class="rv" style="margin-top:14px"><span class="todo">Макет сертификата, кто его выдаёт и номер лицензии: уточнить</span></p>
   </div></section>
 
   <section class="kart yulia">
@@ -582,6 +616,8 @@
 // Без двойного амперсанда: WordPress портит его при вставке страницы.
 (function () {
   var root = document.getElementById('jla');
+  // предзаказ действует до 3 января включительно по Москве
+  if (Date.now() >= Date.parse('2027-01-04T00:00:00+03:00')) root.classList.add('bez-ran');
   if (!root) return;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   root.querySelectorAll('a[href^="#jla-"]').forEach(function (a) {
